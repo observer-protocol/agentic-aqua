@@ -1,3 +1,10 @@
+> # ARCHIVED. **This is a fork and was never an Observer Protocol product.**
+>
+> It is a fork of an upstream MCP server and CLI, and it could not be absorbed into this
+> organisation's repositories for that reason. It is archived so that it is not mistaken on the
+> organisation page for something maintained here. **No package was published from it and nothing
+> was unpublished.** For the upstream project, follow the fork link at the top of this page.
+
 # Agentic AQUA
 
 MCP server and CLI for managing **Bitcoin** and **Liquid Network** wallets through AI assistants like Claude. One seed backs both networks (unified wallet). Agentic AQUA can also operate on the Lightning Network.
